@@ -19,3 +19,5 @@
 .ar-collage{grid-template-rows:minmax(0,1fr)}
 
 .ar-collage{position:relative}.ar-collage>.ar-cover{position:absolute;inset:0;aspect-ratio:auto;background:rgba(69,35,26,.70)}
+
+.goals-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}.goals-grid .journal{height:100%}.goals-grid .eyebrow{color:var(--rust)}@media(max-width:900px){.top nav{gap:1rem}.goals-grid{grid-template-columns:1fr}}
