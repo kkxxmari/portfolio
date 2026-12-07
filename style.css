@@ -156,3 +156,10 @@
 @media(min-width:721px) and (max-width:980px){.skills-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:720px){.skills-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.case .print-card:hover,.case .print-card:focus-within,.portrait-strip a:hover img{scale:none}}
+
+.neptune-case .case-text h4{margin:1.15rem 0 .45rem;font-size:1.03rem;color:#53271c}
+.neptune-case .case-insight h4{margin-top:0}
+.neptune-case > .neptune-gallery{align-content:start}
+.neptune-gallery .print-card:first-child{grid-column:1/-1}
+.neptune-gallery .print-card img{height:auto;aspect-ratio:16/9}
+@media(min-width:975px){.top nav{gap:clamp(.65rem,1.05vw,1.35rem)}}
