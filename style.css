@@ -64,3 +64,49 @@
 .vr-gallery a{display:block;border-radius:.5rem;overflow:hidden;border:1px solid #ffffff25}
 .vr-gallery img{height:auto;aspect-ratio:16/9}
 @media(max-width:640px){.case > div.vr-gallery{grid-template-columns:1fr}}
+
+/* Staggered evidence prints */
+.feature-case{grid-column:1/-1;background:linear-gradient(145deg,#fffaf3 55%,#f6dfcc)}
+.feature-case .case-text{max-width:83ch}
+.case > div.print-gallery,.story-feature .print-gallery{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;
+  gap:clamp(.65rem,2.4vw,2rem);padding:clamp(1rem,3vw,2.7rem) clamp(1.15rem,4vw,3.8rem) clamp(2.5rem,5vw,4.7rem);
+  background:radial-gradient(ellipse at 42% 34%,#f8ead9,#eac4ad);
+}
+.case > div.print-gallery.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.case > div.print-gallery.phones{max-width:54rem;margin-inline:auto;border-radius:1rem 1rem 0 0}
+.print-card{
+  --tilt:-2.1deg;--step:0rem;position:relative;min-width:0;margin:var(--step) 0 0;
+  padding:.55rem .55rem .85rem;background:#fff9ef;border:1px solid #dcbba7;
+  box-shadow:0 12px 24px #43201529;border-radius:.32rem;
+  rotate:var(--tilt);transition:rotate .35s ease,scale .35s ease,box-shadow .35s ease;
+}
+.print-card:nth-child(even){--tilt:2.4deg;--step:1.75rem}
+.print-card:nth-child(3n){--tilt:-1.3deg;--step:3rem}
+.print-card a{display:block;background:#2c1e19;border-radius:.18rem;overflow:hidden}
+.print-card img{height:clamp(11rem,25vw,23rem);object-fit:contain}
+.print-gallery.phones img{height:clamp(14rem,40vw,29rem)}
+.print-card figcaption{font-size:.875rem;line-height:1.35;color:#604338;padding-inline:.15rem}
+.print-card:hover,.print-card:focus-within{rotate:0deg;scale:1.025;z-index:2;box-shadow:0 15px 34px #43201540}
+.animate .print-card.reveal{transition:opacity .55s ease,translate .6s ease,rotate .35s ease,scale .35s ease,box-shadow .35s ease}
+.animate .print-card.reveal:nth-child(2n){transition-delay:.07s,.07s,0s,0s,0s}
+.story-feature{display:grid;grid-template-columns:1fr .95fr;gap:clamp(1rem,4vw,3rem);align-items:center;margin-top:clamp(2rem,6vw,4rem)}
+.story-feature .print-gallery.single{grid-template-columns:1fr;padding:clamp(1.3rem,3vw,2.4rem);border-radius:1rem}
+.story-feature .print-card img{height:auto}
+.career-story .print-card a{background:#fff}
+.career-story .print-card img{max-height:30rem}
+#experience .experience-notes{grid-column:1/-1}
+@media(max-width:720px){
+  .story-feature{grid-template-columns:1fr}
+  .case > div.print-gallery{grid-template-columns:repeat(2,minmax(0,1fr));padding-bottom:2.5rem}
+  .print-card:nth-child(3n){--step:0rem}
+}
+@media(max-width:420px){
+  .case > div.print-gallery{padding-inline:.9rem}
+  .print-card{--tilt:-1.3deg;padding:.3rem .3rem .55rem}
+  .print-card:nth-child(even){--tilt:1.3deg;--step:1rem}
+  .print-card img,.print-gallery.phones img{height:10.4rem}
+}
+@media(prefers-reduced-motion:reduce){.print-card:hover,.print-card:focus-within{scale:none}}
+
+.career-story{margin-block:1.75rem 2rem}
