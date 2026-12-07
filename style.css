@@ -184,22 +184,9 @@
 .phone-print figcaption span{color:var(--muted);margin-top:.22rem}
 .phone-print:hover,.phone-print:focus-within{rotate:0deg;z-index:2}
 .panda-case{background:linear-gradient(125deg,#fffaf1,#f5f5e9)}
-.brand-board{display:grid;gap:.65rem;background:#e8eddb;padding:clamp(.7rem,2vw,1.4rem);border-radius:1rem;color:#174e3c;font-family:Poppins,var(--sans)}
-.brand-board figure{border:1px solid #b9c9b0;border-radius:.7rem;background:#f9fbf0;padding:clamp(.7rem,2vw,1.1rem)}
-.brand-board figcaption{margin:0 0 .55rem;color:#355449;font-weight:700}
-.brand-mark-sample{display:flex;align-items:center;gap:clamp(.65rem,2vw,1.1rem)}
-.brand-mark-sample strong{display:block;font-size:clamp(1.55rem,3vw,2.8rem);line-height:1.15}
-.brand-mark-sample div>span{display:block;margin-top:.35rem;font-size:.86rem}
-.panda-mark{width:clamp(3.2rem,7vw,5.75rem);aspect-ratio:1;flex:none;border-radius:50%;background:url(assets/panda-brand-original.webp) 9.9% 3.55%/556% auto no-repeat}
-.brand-palette>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.35rem}
-.brand-chip{border-radius:.35rem;padding:.75rem .35rem;display:grid;place-items:end center;min-height:4.2rem;text-align:center;font-size:.74rem;line-height:1.25;font-weight:700;color:#214236}
-.brand-chip.green{background:#a5cd93}
-.brand-chip.pale{background:#deebca}
-.brand-chip.pink{background:#f8ced1}
-.brand-board .brand-ad-sample{background:linear-gradient(140deg,#dcecca 65%,#f8ced1 65%)}
-.brand-ad-sample strong{display:block;font-size:clamp(1.65rem,3.5vw,3rem);line-height:1.03}
-.brand-ad-sample p{margin-block:.65rem;color:#28493e;max-width:26ch}
-.brand-ad-sample>span{display:inline-block;color:white;background:#22553e;border-radius:2rem;padding:.48rem .8rem;font-size:.82rem;font-weight:700}
+.brand-guide{min-width:0;margin:0;padding:clamp(.45rem,1.3vw,.85rem);background:#eee9d9;border:1px solid #d5c9b0;border-radius:1rem}
+.brand-guide a{display:block;border-radius:.55rem;overflow:hidden;cursor:zoom-in}
+.brand-guide img{display:block;width:100%;height:auto}
 .case > div.print-gallery{gap:clamp(.55rem,1.25vw,.85rem);padding:clamp(.68rem,1.65vw,1.3rem);align-content:start}
 .case .print-card a{background:#efdecc}
 .case .print-card figcaption{padding-bottom:.1rem}
@@ -211,5 +198,5 @@
 }
 @media(max-width:850px){
   .case > div.showcase-layout{grid-template-columns:minmax(0,1fr)}
-  .showcase-layout .phone-stairs,.showcase-layout .brand-board{grid-row:1}
+  .showcase-layout .phone-stairs,.showcase-layout .brand-guide{grid-row:1}
 }
